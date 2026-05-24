@@ -1,0 +1,7 @@
+name: resume-collector
+version: 0.1.0
+description: "Collect resume documents from any Hermes gateway platform and export JSON/XLSX."
+author: "Kevin"
+kind: standalone
+hooks:
+  - pre_gateway_dispatch
